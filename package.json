@@ -1,0 +1,21 @@
+{
+  "name": "lab6-node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@feathersjs/express": "^5.0.44",
+    "@feathersjs/feathers": "^5.0.44",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "nodemailer": "^8.0.5",
+    "resend": "^6.12.2"
+  }
+}
